@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Digital Products Marketplace
 
 A full-stack web application for buying and selling digital products such as e-books, stock images, audio files, and graphic assets. The platform supports three user roles — Customer, Seller, and Admin — each with a dedicated dashboard and workflow.
@@ -518,3 +519,6 @@ The `dist/` folder can be deployed to Netlify, Vercel, AWS S3 + CloudFront, or a
 - [ ] Move file storage from local disk to a cloud object store.
 - [ ] Enable HTTPS on both the API server and the frontend host.
 - [ ] Set `VITE_API_URL` to the production backend URL before building the frontend.
+=======
+# Digital-Products-Marketplace
+>>>>>>> 36ad1a8b0883cb3147252e4d7820c7bccc307be2
